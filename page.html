@@ -1,0 +1,640 @@
+<!DOCTYPE html>
+<head>
+    <link rel="stylesheet" href="page.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+    <link rel="icon" href="img/favicon.png" type="image/x-icon">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>MASTER TAO CARGO</title>
+</head>
+<body class="roboto-400">
+
+
+
+    <header>
+        <img src="img/logo.png">
+        <nav>
+            <ul class="roboto-300">
+                <li>Цены и сроки</li>
+                <li>Услуги</li>
+                <li>О компании</li>
+                <li>Контакты</li>
+                <li>Оформить груз</li>
+            </ul>
+        </nav>
+        <button class="burger roboto-700" aria-label="Открыть меню">
+            Меню
+        </button>
+        <button id="leave-req" class="roboto-700">Оставить заявку</button>
+    </header>
+
+
+
+    <section id="main" class="banner">
+        <article id="main-content">
+            <p class="roboto-700" id="main-title">ПРЯМОЕ КАРГО ИЗ КИТАЯ</p>
+            <p class="roboto-300" id="main-bottom-text">Доставляем любые грузы из Китая по честной цене</p>
+            <button class="roboto-700">Рассчитать стоимость<img src="img/arrow-right-circle.png"></button>
+        </article>
+        <div class="arrow-div" id="arrow-left-main"><img src="img/arrow-left-no-base.png"></div>
+        <div class="arrow-div" id="arrow-right-main"><img src="img/arrow-right-no-base.png"></div>
+        <img id="dots-main" src="img/hollow-circle.png">
+    </section>
+
+
+
+    <section id="form-holder">
+        <p id="form-title" class="roboto-700">ПОЛУЧИТЬ РАССЧЁТ СТОИМОСТИ ДОСТАВКИ ВАШЕГО ГРУЗА</p>
+        <img src="img/man.png">
+        <article class="banner">
+            <form>
+                
+                <div class="form-part" id="tovar-category">
+                    <p>Категория товара:</p>
+                    <input type="text" placeholder="Категория товара">
+                </div>
+
+                <div class="form-part" id="tovar-price">
+                    <p>Стоимость груза:</p>
+                    <input type="text" placeholder="Введите стоимость">
+                </div>
+
+                <div class="form-part" id="tovar-weight">
+                    <p>Вес груза (кг):</p>
+                    <input type="text" placeholder="Введите вес">
+                </div>
+
+                <div class="form-part" id="tovar-volume">
+                    <p>Объем груза (м3):</p>
+                    <a id="calculate">Рассчитать</a>
+                    <input type="text" placeholder="Введите объем">
+                </div>
+
+                <div class="form-part" id="tovar-checks">
+                    <div class="checkbox-row">
+                        <input type="checkbox" id="opt1">
+                        <label for="opt1">Страховка</label>
+                    </div>
+                    <div class="checkbox-row">
+                        <input type="checkbox" id="opt2">
+                        <label for="opt2">Срочная доставка</label>
+                    </div>
+                </div>
+
+                <div class="form-part" id="tovar-code">
+                    <p>Код ТН ВЭД:</p>
+                    <input type="text" placeholder="Введите код">
+                </div>
+
+                <div class="form-part" id="tovar-photo">
+                    <a id="delete">Удалить фото</a>
+                    <p>Загрузить фото товара</p>
+                    <div class="file-wrapper">
+                        <input type="file" id="file-input">
+                    </div>
+                </div>
+
+                <div class="form-part" id="tovar-btn">
+                    <button type="button" id="form-btn" class="roboto-700 delivery-btn-main">Следующий шаг</button>
+                </div>
+
+            </form>
+        </article>
+    </section>
+
+
+
+    <section class="banner" id="why-us">
+        <div class="container">
+            <p class="section-title roboto-700">ПОЧЕМУ СТОИТ ВЫБРАТЬ ИМЕННО НАС?</p>
+
+            <div class="why-us-grid">
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/tamozh_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Таможенное оформление груза</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/strahovka_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Страховка груза</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/brak_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Проверка товара на брак</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/delivery_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Доставка в любой город РФ</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/consolidation_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Консолидация на складе</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/hranenie_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Ответственное хранение груза</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/helpwithpay_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Помощь в оплате товара</p>
+                </div>
+
+                <div class="why-us-item">
+                    <div class="icon-wrap">
+                        <img src="img/etc_icon.png" alt="">
+                    </div>
+                    <p class="roboto-300">Упаковка, переупаковка, паллетирование груза к международной перевозке</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+
+
+    <section id="delivery-options">
+
+        <header class="section-header">
+            <h2 class="section-title roboto-700">ВАРИАНТЫ ДОСТАВКИ ГРУЗОВ ИЗ КИТАЯ</h2>
+            <div class="green-line"></div>
+        </header>
+
+        <nav class="delivery-nav">
+            <button class="arrow arrow-left" aria-label="Листать влево">
+                <img src="img/arrow-left-no-base.png" alt="">
+            </button>
+        </nav>
+
+        <ul class="delivery-list">
+            
+            
+            <li>
+                <article class="delivery-card">
+                    <figure>
+                        <img src="img/avto-regular.png" class="delivery-img">
+                    </figure>
+
+                    <header class="delivery-title roboto-700">Авто - обычная</header>
+
+                    <ul class="delivery-info">
+                        <li class="roboto-300">
+                            <img src="img/time_icon.png" width="18">
+                            9–15 дней
+                        </li>
+                        <li class="roboto-300">
+                            <img src="img/weight_icon.png" width="18">
+                            от 5 кг
+                        </li>
+                    </ul>
+
+                    <p class="delivery-price roboto-700">
+                        от <strong>2,5$</strong>/кг
+                    </p>
+
+                    <nav class="delivery-buttons">
+                        <button class="delivery-btn-main roboto-700">Оставить заявку</button>
+                        <button class="delivery-btn-secondary roboto-700">Подробнее</button>
+                    </nav>
+                </article>
+            </li>
+
+            
+            <li>
+                <article class="delivery-card">
+                    <figure>
+                        <img src="img/avto-fast.png" class="delivery-img">
+                    </figure>
+
+                    <header class="delivery-title roboto-700">Авто - ускоренная</header>
+
+                    <ul class="delivery-info">
+                        <li class="roboto-300">
+                            <img src="img/time_icon.png" width="18">
+                            7–12 дней
+                        </li>
+                        <li class="roboto-300">
+                            <img src="img/weight_icon.png" width="18">
+                            от 5 кг
+                        </li>
+                    </ul>
+
+                    <p class="delivery-price roboto-700">
+                        от <strong>2,5$</strong>/кг
+                    </p>
+
+                    <nav class="delivery-buttons">
+                        <button class="delivery-btn-main roboto-700">Оставить заявку</button>
+                        <button class="delivery-btn-secondary roboto-700">Подробнее</button>
+                    </nav>
+                </article>
+            </li>
+
+
+            <li>
+                <article class="delivery-card">
+                    <figure>
+                        <img src="img/avia.png" class="delivery-img">
+                    </figure>
+
+                    <header class="delivery-title roboto-700">Авиа</header>
+
+                    <ul class="delivery-info">
+                        <li class="roboto-300">
+                            <img src="img/time_icon.png" width="18">
+                            5–8 дней
+                        </li>
+                        <li class="roboto-300">
+                            <img src="img/weight_icon.png" width="18">
+                            от 1 кг
+                        </li>
+                    </ul>
+
+                    <p class="delivery-price roboto-700">
+                        от <strong>2,5$</strong>/кг
+                    </p>
+
+                    <nav class="delivery-buttons">
+                        <button class="delivery-btn-main roboto-700">Оставить заявку</button>
+                        <button class="delivery-btn-secondary roboto-700">Подробнее</button>
+                    </nav>
+                </article>
+            </li>
+
+
+        </ul>
+
+
+        <nav class="delivery-nav">
+            <button class="arrow arrow-right">
+                <img src="img/arrow-right-no-base.png">
+            </button>
+        </nav>
+
+    </section>
+
+
+
+
+    <section id="services" class="services banner">
+        <header class="services-header">
+            <h2 class="title">Услуги</h2>
+            <span class="orange-line"></span>
+        </header>
+
+        <button class="slider-arrow prev" aria-label="Назад">
+            <img src="img/arrow-left-no-base.png">
+        </button>
+
+        <ul class="services-list">
+            <li class="service-card">
+                <img src="img/services-buying.png" alt="Выкуп товара">
+                <h3>Выкуп товара</h3>
+                <p>
+                    Компания — это полный комплекс логистических услуг
+                    по доставке грузов из Китая в Россию: сборные грузы
+                    и цельные товарные партии, услуги посредника Taobao,
+                    КАРГО Китай–Россия.
+                </p>
+                <a href="#" class="service-btn">Подробнее</a>
+            </li>
+
+            <li class="service-card">
+                <img src="img/services-insurance.png" alt="Страховка груза">
+                <h3>Страховка груза</h3>
+                <p>
+                    Компания — это полный комплекс логистических услуг
+                    по доставке грузов из Китая в Россию: сборные грузы
+                    и цельные товарные партии, услуги посредника Taobao,
+                    КАРГО Китай–Россия.
+                </p>
+                <a href="#" class="service-btn">Подробнее</a>
+            </li>
+
+            <li class="service-card">
+                <img src="img/services-warehouse.png" alt="Аренда склада">
+                <h3>Аренда склада</h3>
+                <p>
+                    Компания — это полный комплекс логистических услуг
+                    по доставке грузов из Китая в Россию: сборные грузы
+                    и цельные товарные партии, услуги посредника Taobao,
+                    КАРГО Китай–Россия.
+                </p>
+                <a href="#" class="service-btn">Подробнее</a>
+            </li>
+        </ul>
+
+        <button class="slider-arrow next" aria-label="Вперёд"> 
+            <img src="img/arrow-right-no-base.png">
+        </button>
+    </section>
+
+
+
+
+    <section id="about" class="about">
+        <article class="about-content">
+            <header class="about-header">
+                <h2 class="title">О КОМПАНИИ</h2>
+                <span class="green-line"></span>
+            </header>
+
+            <p>
+                Компания Азия Карго - это полный комплекс логистических услуг по доставке грузов из Китая в Россию - сборные грузы и цельные товарные партии, услуги посредника ТаоБао, КАРГО Китай-Россия. Для вашего удобства есть тарифы на лёгкий и тяжелый куб. Мы работаем на рынке более 4 лет, а руководители компании занимаются логистикой уже более 11 лет.
+            </p>
+
+            <p>
+                Мы стремимся предоставить лучшие условия доставки и лучший сервис своим клиентам. Выбирая нас - вы выбираете качественную доставку оптимальную по цене и времени! Убедитесь в этом сами!
+            </p>
+        </article>
+
+        <figure class="about-image">
+            <img src="img/tablet.png" alt="Документы компании">
+        </figure>
+    </section>
+
+
+
+    <section class="faq">
+        <h2 class="section-title">
+            Часто задаваемые вопросы
+            <span class="section-line"></span>
+        </h2>
+
+        <div class="faq-layout">
+            <div class="faq-questions">
+
+                <article class="faq-item">
+                    <button class="faq-question">
+                        Как рассчитывается стоимость доставки?
+                        <span class="faq-icon"></span>
+                    </button>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question">
+                        Как происходит оплата за доставку груза?
+                        <span class="faq-icon"></span>
+                    </button>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question">
+                        Как быстро оформить заказ на доставку из Китая в Россию?
+                        <span class="faq-icon"></span>
+                    </button>
+                </article>
+
+                <article class="faq-item active">
+                    <button class="faq-question">
+                        Можно ли через вас оплатить товар поставщику?
+                        <span class="faq-icon"></span>
+                    </button>
+
+                    <div class="faq-answer">
+                        Да, мы предоставляем такую услугу, мы можем взять оплату товара в Китае на себя.
+                        Если у вас нет валютного счёта, то можете оплатить товар в рублях
+                        на наш счёт в России.
+                    </div>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question">
+                        В чём особенность КАРГО доставки из Китая
+                        <span class="faq-icon"></span>
+                    </button>
+                </article>
+
+                <article class="faq-item">
+                    <button class="faq-question">
+                        Какой срок доставки из Китая?
+                        <span class="faq-icon"></span>
+                    </button>
+                </article>
+
+            </div>
+
+            <aside class="faq-form banner">
+                <h3>Остались вопросы?</h3>
+                <p>Оставьте заявку и наш менеджер ответит вам в ближайшее время</p>
+
+                <form>
+                    <input type="text" placeholder="Имя *" required>
+                    <input type="tel" placeholder="Телефон *" required>
+                    <input type="email" placeholder="E-mail">
+                    <textarea class="roboto-300" placeholder="Ваш вопрос"></textarea>
+
+                    <button class="faq-form-btn">
+                        Отправить запрос
+                        <span class="faq-btn-icon"></span>
+                    </button>
+                </form>
+            </aside>
+        </div>
+    </section>
+
+
+
+
+
+    <section class="cooperation banner">
+        <header class="cooperation-header">
+            <h2 class="section-title">
+                ГОТОВЫ К СОТРУДНИЧЕСТВУ?
+                <span class="section-subtitle">Зарегистрируйте груз!</span>
+                <span class="section-line"></span>
+            </h2>
+        </header>
+
+        <div class="cooperation-content">
+
+            <article class="cooperation-text">
+                <p>
+                    Для того, чтобы начать сотрудничество, необходимо оформить груз,
+                    указав информацию о содержимом груза, его стоимость и количество.
+                    А также прикрепив фотографии к заявке.
+                </p>
+
+                <p>
+                    Если требуется проверка товара на соответствие количеству, то при
+                    оформлении груза на нашем сайте укажите это в графе «Примечание».
+                    Данная услуга платная и составляет 3 юаня за одну позицию в заказе.
+                    Любые дополнительные проверки груза обсуждаются индивидуально
+                    в том числе и их стоимость.
+                </p>
+
+                <p>
+                    До отправки груза на наш склад в Китае обязательно позаботьтесь о том,
+                    чтобы сделать маркировку, с номером Вашего заказа у нас на сайте,
+                    для каждой внешней коробки, чтобы мы смогли определить именно Ваш груз.
+                    Если у Вас нет возможности сделать это самостоятельно,
+                    то попросите об этом своего поставщика.
+                </p>
+            </article>
+
+            <figure class="cooperation-image">
+                <img src="img/delivering-img.png" alt="Погрузка контейнера">
+            </figure>
+
+            <figure class="cooperation-image">
+                <img src="img/truck-img.png" alt="Грузовой транспорт">
+            </figure>
+
+            <article class="cooperation-text cooperation-text--right">
+                <p>
+                    После отправки груза на наш склад в Китае, Вам обязательно
+                    нужно указать трек-номер для отслеживания посылок по Китаю
+                    для каждой позиции в заказе. Внести трек-номер можно на
+                    странице заказа. Трек-номер — это ещё одна мера для
+                    идентификации Вашего груза на нашем складе.
+                </p>
+
+                <p>
+                    Если Вы оформили груз по нашей инструкции и сделали всё правильно,
+                    то при получении Вашего груза на складе в Китае статус заказа
+                    изменится на «На складе».
+                </p>
+
+                <button class="btn-orange cooperation-btn">
+                    <span class="btn-text">Оформить груз</span>
+                    <span class="btn-icon"></span>
+                </button>
+            </article>
+
+        </div>
+    </section>
+
+
+
+
+    <footer class="footer">
+        <span class="footer-line"></span>
+
+        <div class="footer-content">
+            <!-- ЛЕВАЯ КОЛОНКА -->
+            <section class="footer-info">
+                <img src="img/logo.png" alt="Master Tao Cargo" class="footer-logo">
+
+                <p class="footer-contacts">
+                    8(800)600-18-69<br>
+                    info@cargosaia.info
+                </p>
+
+                <address class="footer-address">
+                    Адрес в Китае:<br>
+                    浙江省金华市义乌市后宅街道洪华小区5栋<br>
+                    统一社会信用代码91330782MA28F4LJ6B<br>
+                    15966660379
+                </address>
+
+                <div class="footer-socials">
+                    <a href="#" aria-label="Instagram">
+                        <img src="img/ig-img.png" alt="">
+                    </a>
+                    <a href="#" aria-label="VK">
+                        <img src="img/vk-img.png" alt="">
+                    </a>
+                    <a href="#" aria-label="Telegram">
+                        <img src="img/tg-img.png" alt="">
+                    </a>
+                </div>
+            </section>
+
+            <!-- КОЛОНКИ ССЫЛОК -->
+            <nav class="footer-nav">
+                <section>
+                    <h4>Грузоперевозки</h4>
+                    <ul>
+                        <li><a href="#">Цены и сроки</a></li>
+                        <li><a href="#">Услуги</a></li>
+                        <li><a href="#">О компании</a></li>
+                        <li><a href="#">Контакты</a></li>
+                        <li><a href="#">Оформить груз</a></li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h4>Услуги</h4>
+                    <ul>
+                        <li><a href="#">Выкуп товара</a></li>
+                        <li><a href="#">Страховка груза</a></li>
+                        <li><a href="#">Аренда склада</a></li>
+                        <li><a href="#">Перевод денежных средств</a></li>
+                    </ul>
+                </section>
+
+                <section>
+                    <h4>Информация</h4>
+                    <ul>
+                        <li><a href="#">Отзывы</a></li>
+                        <li><a href="#">Требования к грузу</a></li>
+                        <li><a href="#">Договор-оферта</a></li>
+                        <li><a href="#">Как заключить договор</a></li>
+                        <li><a href="#">Способы оплаты услуг</a></li>
+                        <li><a href="#">Документы</a></li>
+                        <li><a href="#">Статьи</a></li>
+                    </ul>
+                </section>
+            </nav>
+        </div>
+    </footer>
+
+
+
+
+    <dialog id="modal-step-2" class="modal-overlay">
+        <section class="modal-content form-holder">
+            <header class="steps-indicator">
+                <span class="step active">1</span>
+                <span class="step active">2</span>
+                <span class="step">3</span>
+            </header>
+            <form class="step-form-2">
+                <fieldset class="input-group">
+                    <label for="name">Имя:</label>
+                    <input type="text" id="name" placeholder="Ваше имя" class="roboto-400">
+                </fieldset>
+                <div class="input-row">
+                    <fieldset class="input-group phone-group">
+                        <label for="phone">Номер телефона:</label>
+                        <input type="tel" id="phone" placeholder="+7 (___) ___-__-__" class="roboto-400">
+                    </fieldset>
+                    <fieldset class="input-group email-group">
+                        <label for="email">Email:</label>
+                        <input type="email" id="email" placeholder="Введите e-mail" class="roboto-400">
+                    </fieldset>
+                </div>
+                <fieldset class="input-group comment-group">
+                    <label for="comment">Комментарий:</label>
+                    <textarea id="comment" placeholder="Подробности о товаре, описание, количество" class="roboto-400"></textarea>
+                </fieldset>
+                <nav class="modal-buttons">
+                    <button type="button" class="modal-btn-back roboto-700">Назад</button>
+                    <button type="button" class="delivery-btn-main roboto-700 modal-btn-next">
+                        Следующий шаг <img src="img/arrow-right-circle.png" alt="">
+                    </button>
+                </nav>
+            </form>
+        </section>
+    </dialog>
+</body>
+<script src="page.js"></script>
