@@ -581,7 +581,6 @@ header > button {
 
 
 
-/* ===== SERVICES ===== */
 
 .services {
     width: 100%;
@@ -631,7 +630,6 @@ header > button {
     object-fit: cover;
 }
 
-/* Градиент */
 .service-card::after {
     content: "";
     position: absolute;
@@ -645,7 +643,6 @@ header > button {
     z-index: 1;
 }
 
-/* Текст справа */
 .service-card h3 {
     position: absolute;
     bottom: 220px;
@@ -748,7 +745,6 @@ header > button {
     margin-bottom: 18px;
 }
 
-/* ===== IMAGE ===== */
 
 .about-image {
     position: relative;
@@ -772,12 +768,10 @@ header > button {
 
 
 
-/* Секция без фона */
 .faq {
     padding: 20px 0;
 }
 
-/* Заголовок */
 .section-title {
     text-align: center;
     color: #fff;
@@ -794,17 +788,16 @@ header > button {
     margin: 15px auto 0;
 }
 
-/* Общий лейаут */
 .faq-layout {
     max-width: 1300px;
     margin: 0 auto;
     display: flex;
     gap: 60px;
     align-items: flex-start;
-    overflow: visible; /* важно: ничего не режем */
+    overflow: visible;
 }
 
-/* Вопросы — КОЛОНКОЙ */
+
 .faq-questions {
     flex: 1;
     display: flex;
@@ -844,7 +837,6 @@ header > button {
     background-position: center;
 }
 
-/* Активный вопрос */
 .faq-item.active .faq-question {
     background: #fff;
     color: #2b2f3e;
@@ -854,7 +846,6 @@ header > button {
     border-color: #f2994a;
 }
 
-/* Ответ */
 .faq-answer {
     margin-top: 12px;
     background: #fff;
@@ -865,7 +856,6 @@ header > button {
     line-height: 1.5;
 }
 
-/* Форма */
 .faq-form {
     width: 360px;
     background: #34384b;
@@ -930,7 +920,6 @@ header > button {
     width: 100%;
 }
 
-/* иконка в кнопке */
 .faq-btn-icon {
     position: absolute;
     right: 20px;
@@ -998,7 +987,7 @@ header > button {
 }
 
 .cooperation-btn {
-    position: relative; /* 🔑 ОБЯЗАТЕЛЬНО */
+    position: relative;
     display: inline-flex;
     align-items: center;
     justify-content: space-between;
@@ -1039,7 +1028,6 @@ header > button {
     position: relative;
 }
 
-/* верхняя линия */
 .footer-line {
     display: block;
     width: 100%;
@@ -1048,7 +1036,6 @@ header > button {
     margin-bottom: 50px;
 }
 
-/* основной контент */
 .footer-content {
     max-width: 1300px;
     margin: 0 auto;
@@ -1057,7 +1044,6 @@ header > button {
     align-items: flex-start;
 }
 
-/* левая колонка */
 .footer-info {
     max-width: 320px;
     color: #cfd3e0;
@@ -1081,7 +1067,6 @@ header > button {
     line-height: 1.5;
 }
 
-/* соцсети */
 .footer-socials {
     display: flex;
     gap: 12px;
@@ -1092,7 +1077,6 @@ header > button {
     height: 32px;
 }
 
-/* навигация */
 .footer-nav {
     display: flex;
     gap: 80px;
@@ -1181,7 +1165,6 @@ footer ul {
     z-index: 2;
 }
 
-/* Индикатор шагов */
 .steps-indicator {
     display: flex;
     justify-content: center;
@@ -1193,7 +1176,7 @@ footer ul {
     width: 40px;
     height: 40px;
     border-radius: 50%;
-    background-color: #3f445a; /* Цвет по умолчанию */
+    background-color: #3f445a;
     color: white;
     font-size: 18px;
     display: flex;
@@ -1204,7 +1187,7 @@ footer ul {
 
 .steps-indicator .step:nth-child(1),
 .steps-indicator .step:nth-child(2) {
-    background-color: #8CC63E; /* Активный цвет */
+    background-color: #8CC63E;
 }
 
 /* Форма */
@@ -1234,7 +1217,6 @@ footer ul {
     color: #2b2f3e;
     font-size: 16px;
     box-sizing: border-box;
-    /* Используем робуто-400, как на скриншоте */
     font-family: "Roboto", sans-serif; 
 }
 
@@ -1258,7 +1240,6 @@ footer ul {
     margin-top: 30px;
 }
 
-/* Кнопка "Назад" */
 .modal-btn-back {
     background-color: #34384b; 
     border: none;
@@ -1270,13 +1251,12 @@ footer ul {
     width: 150px;
 }
 
-/* Кнопка "Следующий шаг" - переиспользуем delivery-btn-main */
 .modal-btn-next {
     display: flex;
     align-items: center;
     justify-content: space-between;
     padding: 15px 25px;
-    width: 250px; /* Фиксируем ширину для соответствия дизайну */
+    width: 250px;
 }
 
 .modal-btn-next img {
@@ -1284,7 +1264,6 @@ footer ul {
     width: 20px;
 }
 
-/* Стили плейсхолдеров */
 .input-group input::placeholder,
 .input-group textarea::placeholder {
     color: #a0a0a0;
@@ -1310,12 +1289,10 @@ fieldset {
         padding-right: 20px;
     }
 
-    /* cooperation */
     .cooperation-content {
         grid-template-columns: 1fr !important;
     }
 
-    /* faq */
     .faq-layout {
         flex-direction: column !important;
     }
@@ -1325,7 +1302,6 @@ fieldset {
         max-width: 500px;
     }
 
-    /* footer */
     .footer-container {
         flex-wrap: wrap !important;
         gap: 40px;
@@ -1394,7 +1370,6 @@ fieldset {
 
 @media (max-width: 768px) {
 
-    /* banner */
     .banner {
         min-height: auto !important;
         padding: 80px 0;
@@ -1410,7 +1385,6 @@ fieldset {
         display: none !important;
     }
 
-    /* services */
     .services-list {
         flex-direction: column !important;
     }
@@ -1488,13 +1462,11 @@ fieldset {
         width: 90%;
     }
 
-    /* modal & forms */
     .form-holder {
         max-width: 100% !important;
         border-radius: 0;
     }
 
-    /* footer */
     .footer-container {
         flex-direction: column !important;
     }
